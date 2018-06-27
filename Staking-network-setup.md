@@ -9,7 +9,7 @@ EXCC Deploy instruction.
 		- EXCC: Cold and Voting wallet (mnemonic, masterpubkey)
 			Config files (exccwallet.config, stakepoold.conf, exccstakepool.conf)	
 
-	- MySQL setup (RDS or Stakepool webserver)
+	- MySQL setup (RDS or next to Stakepool WebApp)
 		- Setup MySql with `stakepool` user
 		- Create database `stakepool`
 	- Build `exccd`, `exccwallet`, `stakepoold` and `exccstakepool` binaries
